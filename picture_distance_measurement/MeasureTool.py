@@ -45,12 +45,8 @@ class MeasurementTool(object):
         self.menu_bar.add_cascade(label="Help", menu=self.help_menu)
         self.help_menu.add_command(label="教程", command=lambda: showinfo("Dinosaur Measurement Tutorial",'腾讯文档：https://docs.qq.com/doc/DZk5PbHJNUE9QZ1Ja'))
         self.file_menu.add_command(label="软件信息", command=lambda: showinfo('Dinosaur Measurement',
-                                                                    '作者：孙建昊\n'
-                                                                    '导师：陈中强 & 黄元耕\n'
-                                                                    '单位：中国地质大学生物地质与环境地质国家重点实验室\n'
-                                                                    '版本：1.0\n'
-                                                                    '联系方式1：contact@example.com\n'
-                                                                    '联系方式2：jianhaosun@cug.edu.cn'))
+                                                                    '作者：开源贡献者\n'
+                                                                    '版本：1.0\n'))
         self.root.config(menu=self.menu_bar)
 
         self.ratio_label = Label(self.root, text="Length of bar (cm):", font=self.custom_font)
